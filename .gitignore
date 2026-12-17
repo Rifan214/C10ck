@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+*.hprof
+.DS_Store
+Thumbs.db
+catatan.txt

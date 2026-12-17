@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glass tube silhouette -->
+    <path
+        android:fillColor="#140C08"
+        android:strokeColor="#5A3318"
+        android:strokeWidth="1.6"
+        android:pathData="M39,24 C39,19 69,19 69,24 L69,80 C69,84 39,84 39,80 Z" />
+    <!-- Outer glow for filament '0' -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3D00"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,34 A9,18 0 1,0 54,70 A9,18 0 1,0 54,34 Z" />
+    <!-- Mid neon glow for filament '0' -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,34 A9,18 0 1,0 54,70 A9,18 0 1,0 54,34 Z" />
+    <!-- Hot inner core for filament '0' -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF3D1"
+        android:strokeWidth="2.1"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,34 A9,18 0 1,0 54,70 A9,18 0 1,0 54,34 Z" />
+</vector>
